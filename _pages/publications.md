@@ -46,7 +46,7 @@ Hoje Lee, Minchan Kim, Jaewon Kwon, <b>Jain Koo</b>, Yongju Lee, Won Hur, Jiwon 
 <li>
 <strong>DiVA: Algorithm–System Co-Design for Visual Autoregressive Models via Submap-Level Retrievals</strong>
 <br>
-<b>Jain Koo</b>, Sungbin Kim, Enhyeok Jang, Sungwoo Kim, Yingyan (Celine) Lin, and Won Woo Ro. <i>HPCA 2027, Under Review</i>.
+<b>Jain Koo</b>, Sungbin Kim, Enhyeok Jang, Sungwoo Kim, Hyunwuk Lee, Yingyan (Celine) Lin, and Won Woo Ro. <i>HPCA 2027, Under Review</i>.
 {% include publication-links.html
   paperurl="/files/DiVA_Arxiv.pdf"
 %}
@@ -64,7 +64,7 @@ Yun Seok Kim, Sungbin Kim, Mingu Jung, Enhyeok Jang, <b>Jain Koo</b>, and Won Wo
 <li>
 <strong>WRAITH: Widening Reach via Auxiliary Idle-Core TLB Harnessing</strong>
 <br>
-Bomin Shim*, <b>Jain Koo</b>*, and Won Woo Ro (*equal contribution). <i>In Preparation</i>.
+Bomin Shim*, <b>Jain Koo</b>*, Seunghyun Jin*, and Won Woo Ro (*equal contribution). <i>In Preparation</i>.
 </li>
 
 </ol>
