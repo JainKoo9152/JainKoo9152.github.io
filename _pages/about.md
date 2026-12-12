@@ -15,12 +15,11 @@ I received my Bachelor's degree in Electrical and Electronic Engineering (1st ma
 ## Research Interests
 My research focuses on **efficient computing systems for emerging machine learning workloads**, broadly in these three categories:
   1. Computer architecture for datacenter efficiency.
-  2. Efficient GPU resource management.
+  2. Efficient ML systems.
   3. Hardware-software co-design for emerging AI workloads.
 
 ## Selected Awards
   - BK21 Research Fellowship, Yonsei University (2025–2027)
-  - J.H. Foundation Research Fellowship (2026–2027)
   - Graduate Student Research Assistant Scholarship, Yonsei University (2025)
   - Academic Honors, Yonsei University (2024)
   - Yonsei Jinri Scholarship, Yonsei University (2024)
